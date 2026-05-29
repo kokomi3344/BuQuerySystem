@@ -1,0 +1,386 @@
+.batch-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.resource-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 0 0 auto;
+}
+
+.resource-label {
+    font-size: 14px;
+    color: #606266;
+    white-space: nowrap;
+    line-height: 40px;
+}
+
+.resource-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    flex: 1;
+}
+
+.resource-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background-color: #fff;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #606266;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+.resource-item:hover {
+    border-color: #409eff;
+    color: #409eff;
+}
+
+.resource-item.active {
+    background-color: #ecf5ff;
+    border-color: #409eff;
+    color: #409eff;
+}
+
+.resource-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.resource-select-all {
+    font-weight: 500;
+    background-color: #f5f7fa;
+}
+
+.resource-item.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+    background-color: #f5f5f5;
+}
+
+.no-resource-tip {
+    font-size: 14px;
+    color: #909399;
+    line-height: 40px;
+}
+
+.query-type-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.query-type-label {
+    font-size: 14px;
+    color: #606266;
+    white-space: nowrap;
+}
+
+.query-type-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    flex: 1;
+}
+
+.query-type-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background-color: #fff;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #606266;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    height: 40px;
+    box-sizing: border-box;
+}
+
+.query-type-item:hover {
+    border-color: #409eff;
+    color: #409eff;
+}
+
+.query-type-item input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.query-values-container {
+    margin-top: 20px;
+}
+
+.query-values-body {
+    display: flex;
+    gap: 16px;
+}
+
+.query-values-left {
+    width: 50%;
+    flex-shrink: 0;
+}
+
+.query-values-right {
+    width: 50%;
+    display: flex;
+    align-items: flex-start;
+}
+
+.tip {
+    width: 100%;
+    padding: 16px;
+    background-color: #f0f9eb;
+    border: 1px solid #e1f3d8;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #67c23a;
+}
+
+.tip-title {
+    font-weight: 500;
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #529b2e;
+}
+
+.tip-content {
+    color: #606266;
+    line-height: 1.8;
+}
+
+.tip-link {
+    color: #409eff;
+    text-decoration: none;
+}
+
+.tip-link:hover {
+    text-decoration: underline;
+}
+
+.query-values-label {
+    font-size: 14px;
+    color: #606266;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.query-values-count {
+    font-size: 12px;
+    color: #909399;
+}
+
+#batchQueryValues {
+    width: 100%;
+    height: 150px;
+    padding: 12px;
+    border: 1px solid #dcdfe6;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+#batchQueryValues:focus {
+    outline: none;
+    border-color: #409eff;
+}
+
+#batchQueryValues.validation-error {
+    border-color: #f56c6c !important;
+    box-shadow: 0 0 0 2px rgba(245, 108, 108, 0.2);
+}
+
+.batch-editor-wrapper {
+    display: flex;
+    border: 1px solid #dcdfe6;
+    border-radius: 4px;
+    background: #fff;
+    height: 150px;
+    overflow: hidden;
+    position: relative;
+}
+
+.batch-editor-wrapper:focus-within {
+    border-color: #409eff;
+}
+
+.batch-editor-wrapper.validation-error {
+    border-color: #f56c6c !important;
+    box-shadow: 0 0 0 2px rgba(245, 108, 108, 0.2);
+}
+
+.batch-line-numbers {
+    width: 40px;
+    min-width: 40px;
+    background: #f5f7fa;
+    border-right: 1px solid #dcdfe6;
+    padding: 12px 8px;
+    text-align: right;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #909399;
+    overflow: hidden;
+    user-select: none;
+}
+
+.batch-line-numbers .line-number {
+    height: 22.4px;
+}
+
+.batch-line-numbers .line-number.error {
+    color: #f56c6c;
+    font-weight: bold;
+}
+
+.batch-editor {
+    flex: 1;
+    padding: 12px;
+    font-size: 14px;
+    font-family: inherit;
+    line-height: 1.6;
+    overflow-y: auto;
+    outline: none;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.batch-editor:empty:before {
+    content: attr(placeholder);
+    color: #c0c4cc;
+    pointer-events: none;
+    white-space: pre-wrap;
+}
+
+.batch-editor div {
+    min-height: 22.4px;
+}
+
+.batch-editor .line {
+    min-height: 22.4px;
+}
+
+.batch-editor .line.error {
+    background-color: #fef0f0;
+    color: #f56c6c;
+}
+
+.batch-upload-btn {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #dcdfe6;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #606266;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.batch-upload-btn:hover {
+    color: #409eff;
+    border-color: #409eff;
+    background: #fff;
+}
+
+.batch-editor.readonly {
+    background-color: #f5f7fa;
+}
+
+.batch-editor .line-wrapper {
+    display: flex;
+    align-items: center;
+    min-height: 22.4px;
+}
+
+.batch-editor .line-wrapper .line-content {
+    flex: 1;
+}
+
+.batch-editor .line-wrapper .line-delete-btn {
+    width: 20px;
+    height: 20px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: #f56c6c;
+    color: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 12px;
+    margin-left: 8px;
+    flex-shrink: 0;
+}
+
+.batch-editor .line-wrapper.error .line-delete-btn {
+    display: flex;
+}
+
+.batch-editor .line-wrapper.error .line-delete-btn:hover {
+    background: #f78989;
+}
+
+.batch-error-actions {
+    margin-top: 8px;
+    text-align: right;
+}
+
+.batch-delete-all-btn {
+    padding: 6px 16px;
+    font-size: 13px;
+    color: #f56c6c;
+    background: #fef0f0;
+    border: 1px solid #fbc4c4;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.batch-delete-all-btn:hover {
+    background: #f56c6c;
+    color: #fff;
+}
+
+.batch-submit-wrapper {
+    margin-top: 24px;
+    text-align: center;
+}
+
+#batchCreateBtn {
+    min-width: 200px;
+    padding: 12px 40px;
+    font-size: 16px;
+}
+
+.batch-input-hint {
+    font-size: 12px;
+    color: #909399;
+    margin-top: 8px;
+}

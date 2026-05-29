@@ -1,0 +1,305 @@
+.fh-header {
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 16px 0;
+}
+
+.fh-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fh-btn-back {
+    color: #409eff;
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 20px;
+    padding: 8px 16px;
+    border: 1px solid #409eff;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.fh-btn-back:hover {
+    background-color: #409eff;
+    color: #fff;
+}
+
+/* DataTables样式覆盖 */
+.fh-dt-wrapper {
+    overflow-x: auto;
+}
+
+.fh-dt-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.dataTables_paginate {
+    display: flex;
+    gap: 5px;
+}
+
+.dataTables_paginate .paginate_button {
+    padding: 6px 12px;
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.dataTables_paginate .paginate_button:hover {
+    background-color: #bdc3c7;
+}
+
+.dataTables_paginate .paginate_button.current {
+    background-color: #409eff;
+    color: white;
+}
+
+.dataTables_paginate .paginate_button.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.dataTables_length select {
+    padding: 6px 10px;
+    border: 1px solid #dcdfe6;
+    border-radius: 4px;
+    margin: 0 5px;
+}
+
+.dataTables_info {
+    color: #606266;
+    font-size: 14px;
+}
+
+.dataTable {
+    width: 100% !important;
+}
+
+.fh-header-content h1 {
+    font-size: 20px;
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+.fh-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.fh-result-header {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.fh-header-item {
+    margin-right: 40px;
+    margin-bottom: 10px;
+}
+
+.fh-header-item label {
+    font-weight: bold;
+    color: #606266;
+    margin-right: 10px;
+}
+
+.fh-header-item span {
+    color: #303133;
+}
+
+.fh-result-layout {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.fh-result-sidebar {
+    width: 160px;
+    flex-shrink: 0;
+    background-color: #f5f7fa;
+    border-radius: 6px;
+    padding: 10px 0;
+    position: sticky;
+    top: 20px;
+    align-self: flex-start;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+}
+
+.fh-nav-item {
+    padding: 12px 20px;
+    font-size: 14px;
+    color: #606266;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-left: 3px solid transparent;
+}
+
+.fh-nav-item:hover {
+    background-color: #e6f7ff;
+    color: #409eff;
+}
+
+.fh-nav-item.active {
+    background-color: #e6f7ff;
+    color: #409eff;
+    border-left-color: #409eff;
+    font-weight: 500;
+}
+
+.fh-result-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.fh-result-section {
+    display: block;
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #ebeef5;
+}
+
+.fh-result-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.fh-section-title {
+    font-size: 18px;
+    color: #303133;
+    margin-bottom: 15px;
+    padding-left: 10px;
+    border-left: 4px solid #409eff;
+}
+
+.fh-table-wrapper {
+    margin-bottom: 20px;
+    overflow-x: auto;
+    position: relative;
+}
+
+.fh-table th,
+.fh-table td {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.cell-ellipsis {
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fh-table-wrapper.fh-loading-active::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.fh-table-wrapper.fh-loading-active::before {
+    content: '加载中...';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 15px 30px;
+    border-radius: 4px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    color: #409eff;
+    font-size: 14px;
+    z-index: 11;
+}
+
+[id$="-pagination"] {
+    margin-top: 16px;
+    padding: 10px 0;
+}
+
+.fh-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+
+.fh-pagination-info {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+.fh-pagination-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.fh-btn-secondary {
+    padding: 8px 20px;
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.fh-btn-secondary:hover {
+    background-color: #bdc3c7;
+}
+
+.fh-btn-secondary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .fh-result-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .fh-header-item {
+        margin-right: 0;
+        width: 100%;
+    }
+    
+    .fh-table-wrapper {
+        overflow-x: auto;
+    }
+}

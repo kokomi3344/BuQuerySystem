@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>任务监控</title>
+    <link rel="stylesheet" href="fh-ui/css/fh-ui.css?v=20260521141853">
+    <link rel="stylesheet" href="fh-ui/js/plugins/datatables/datatables.min.css?v=20260521141853">
+    <link rel="stylesheet" href="css/admin.css?v=20260521141853">
+</head>
+<body>
+    <div class="admin-header">
+        <div class="admin-header-content">
+            <h1>任务监控</h1>
+            <div class="admin-header-nav">
+                <a href="admin.html" class="admin-nav-item">资源管理</a>
+                <a href="metadata-manage.html" class="admin-nav-item">字段元数据</a>
+                <a href="task-monitor.html" class="admin-nav-item active">任务监控</a>
+            </div>
+        </div>
+    </div>
+    <div class="admin-container">
+        <div class="admin-tabs">
+            <div class="admin-tab active" data-tab="task">任务列表</div>
+            <div class="admin-tab" data-tab="command">指令列表</div>
+        </div>
+        
+        <div id="taskTab" class="admin-tab-content active">
+            <div class="admin-filter-section">
+                <div class="admin-filter-item">
+                    <label>任务状态：</label>
+                    <select id="taskStatusFilter" class="form-select">
+                        <option value="">全部</option>
+                        <option value="pending">待执行</option>
+                        <option value="running">执行中</option>
+                        <option value="completed">已完成</option>
+                        <option value="failed">失败</option>
+                    </select>
+                </div>
+                <button id="taskFilterBtn" class="btn btn-primary">筛选</button>
+                <button id="refreshTaskBtn" class="btn btn-default">刷新</button>
+            </div>
+            <div class="admin-table-wrapper">
+                <table id="taskMonitorTable" class="dataTable admin-table admin-table-striped admin-table-hover">
+                    <thead>
+                        <tr>
+                            <th>任务ID</th>
+                            <th>查询内容</th>
+                            <th>状态</th>
+                            <th>进度</th>
+                            <th>创建时间</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="taskMonitorList"></tbody>
+                </table>
+            </div>
+            <div id="task-monitor-pagination"></div>
+        </div>
+        
+        <div id="commandTab" class="admin-tab-content">
+            <div class="admin-filter-section">
+                <div class="admin-filter-item">
+                    <label>指令状态：</label>
+                    <select id="commandStatusFilter" class="form-select">
+                        <option value="">全部</option>
+                        <option value="pending">待执行</option>
+                        <option value="running">执行中</option>
+                        <option value="success">成功</option>
+                        <option value="failed">失败</option>
+                    </select>
+                </div>
+                <div class="admin-filter-item">
+                    <label>资源编码：</label>
+                    <select id="commandResourceFilter" class="form-select">
+                        <option value="">全部</option>
+                    </select>
+                </div>
+                <button id="commandFilterBtn" class="btn btn-primary">筛选</button>
+                <button id="refreshCommandBtn" class="btn btn-default">刷新</button>
+            </div>
+            <div class="admin-table-wrapper">
+                <table id="commandMonitorTable" class="dataTable admin-table admin-table-striped admin-table-hover">
+                    <thead>
+                        <tr>
+                            <th>指令ID</th>
+                            <th>任务ID</th>
+                            <th>资源编码</th>
+                            <th>状态</th>
+                            <th>结果数量</th>
+                            <th>执行时间</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="commandMonitorList"></tbody>
+                </table>
+            </div>
+            <div id="command-monitor-pagination"></div>
+        </div>
+    </div>
+
+    <script src="js/jquery-3.6.0.min.js?v=20260521141853"></script>
+    <script src="js/crypto-js.min.js?v=20260521141853"></script>
+    <script src="js/jsencrypt.min.js?v=20260521141853"></script>
+    <script src="js/crypto-utils.js?v=20260521141853"></script>
+    <script src="fh-ui/js/fh-ui.js?v=20260521141853"></script>
+    <script src="fh-ui/js/plugins/datatables/datatables.min.js?v=20260521141853"></script>
+    <script src="js/task-monitor.js?v=20260521141853"></script>
+</body>
+</html>

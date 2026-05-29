@@ -1,0 +1,364 @@
+.fh-header {
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 16px 0;
+}
+
+.fh-header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.fh-header-content h1 {
+    font-size: 20px;
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+#taskListBtn {
+    position: absolute;
+    right: 20px;
+}
+
+.fh-btn-outline {
+    padding: 8px 16px;
+    background-color: #fff;
+    border: 1px solid #409eff;
+    border-radius: 4px;
+    color: #409eff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fh-btn-outline:hover {
+    background-color: #ecf5ff;
+}
+
+.fh-header-content h1 {
+    font-size: 20px;
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+.fh-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.fh-search-section {
+    width: 100%;
+}
+
+.fh-search-card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 30px 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.fh-second-nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.fh-second-btn {
+    padding: 8px 20px;
+    border: 1px solid #dcdfe6;
+    background-color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #606266;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fh-second-btn:hover {
+    border-color: #409eff;
+    color: #409eff;
+}
+
+.fh-second-btn.active {
+    background-color: #409eff;
+    border-color: #409eff;
+    color: #fff;
+}
+
+.fh-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.fh-icon-btn {
+    align-self: flex-end; 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: transparent;
+    border: 1px solid #dcdfe6;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: #606266;
+}
+
+.fh-icon-btn:hover {
+    border-color: #409eff;
+    color: #409eff;
+    background-color: #ecf5ff;
+}
+
+.fh-icon-btn i {
+    font-size: 18px;
+}
+
+.fh-input-row {
+    flex: 1;
+    display: flex;
+    gap: 0;
+}
+
+.fh-select {
+    padding: 16px 20px;
+    border: 2px solid #dcdfe6;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+    font-size: 15px;
+    background-color: #f5f7fa;
+    color: #606266;
+    cursor: pointer;
+    min-width: 100px;
+    outline: none;
+}
+
+.fh-select:focus {
+    border-color: #409eff;
+}
+
+.fh-input {
+    flex: 1;
+    padding: 16px 20px;
+    border: 2px solid #dcdfe6;
+    border-radius: 0 8px 8px 0;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.fh-input:focus {
+    outline: none;
+    border-color: #409eff;
+}
+
+.fh-btn-primary {
+    padding: 16px 48px;
+    background-color: #409eff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.fh-btn-primary:hover {
+    background-color: #66b1ff;
+}
+
+.fh-btn-lg {
+    font-size: 16px;
+    padding: 16px 48px;
+}
+
+.fh-resource-section {
+    margin-bottom: 24px;
+    padding: 16px;
+    background-color: #f9fafc;
+    border-radius: 8px;
+    border: 1px solid #ebeef5;
+}
+
+.fh-resource-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.fh-resource-label {
+    font-size: 15px;
+    color: #606266;
+    font-weight: 500;
+}
+
+.fh-select-all-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #409eff;
+    cursor: pointer;
+}
+
+.fh-select-all-wrapper input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.fh-resource-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.fh-resource-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background-color: #fff;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #606266;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fh-resource-item:hover {
+    border-color: #409eff;
+    color: #409eff;
+}
+
+.fh-resource-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.fh-resource-item input[type="checkbox"]:checked + span {
+    color: #409eff;
+}
+
+.fh-time-range {
+    margin-bottom: 24px;
+    padding: 16px;
+    background-color: #f9fafc;
+    border-radius: 8px;
+    border: 1px solid #ebeef5;
+}
+
+.fh-time-label {
+    font-size: 15px;
+    color: #606266;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.fh-time-options {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.fh-time-btn {
+    padding: 10px 20px;
+    border: 1px solid #dcdfe6;
+    background-color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #606266;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fh-time-btn:hover {
+    border-color: #409eff;
+    color: #409eff;
+}
+
+.fh-time-btn.active {
+    background-color: #409eff;
+    border-color: #409eff;
+    color: #fff;
+}
+
+.fh-custom-time {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.fh-date-picker {
+    padding: 10px 14px;
+    border: 1px solid #dcdfe6;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 180px;
+}
+
+.fh-date-separator {
+    color: #909399;
+}
+
+.no-resource-hint {
+    color: #909399;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+@media (max-width: 768px) {
+    .fh-header-content {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .fh-header-content h1 {
+        width: 100%;
+        text-align: left;
+        margin-bottom: 10px;
+    }
+    
+    .fh-container {
+        padding: 20px;
+    }
+    
+    .fh-search-card {
+        padding: 20px;
+    }
+    
+    .fh-input-wrapper {
+        flex-direction: column;
+    }
+    
+    .fh-btn-primary {
+        width: 100%;
+    }
+    
+    .fh-time-options {
+        flex-direction: column;
+    }
+    
+    .fh-time-btn {
+        width: 100%;
+    }
+    
+    .fh-btn-outline {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+}

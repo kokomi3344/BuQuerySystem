@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>任务列表</title>
+    <link rel="stylesheet" href="fh-ui/css/fh-ui.css?v=20260521141853">
+    <link rel="stylesheet" href="fh-ui/js/plugins/laydate/theme/default/laydate.css?v=20260521141853">
+    <link rel="stylesheet" href="fh-ui/js/plugins/datatables/datatables.min.css?v=20260521141853">
+    <link rel="stylesheet" href="css/task.css?v=20260521141853">
+</head>
+<body>
+    <div class="fh-header">
+        <div class="fh-header-content">
+            <h1>任务列表</h1>
+        </div>
+    </div>
+    <div class="fh-container">
+        <div class="fh-filter-section">
+            <div class="fh-filter-row">
+                <span class="fh-filter-label">时间筛选：</span>
+                <div class="fh-time-options">
+                    <button class="fh-time-btn" data-type="24h">前 24 小时</button>
+                    <button class="fh-time-btn" data-type="48h">前 48 小时</button>
+                    <button class="fh-time-btn" data-type="week">前一周</button>
+                    <button class="fh-time-btn" data-type="month">前一个月</button>
+                    <button class="fh-time-btn" data-type="3month">前三个月</button>
+                    <button class="fh-time-btn active" data-type="6month">前六个月</button>
+                    <button class="fh-time-btn" data-type="year">前一年</button>
+                    <button class="fh-time-btn" data-type="custom">自定义</button>
+                </div>
+            </div>
+            <div class="fh-filter-row fh-custom-time-row" style="display: none;">
+                <span class="fh-filter-label"></span>
+                <div class="fh-custom-time">
+                    <input type="text" id="startTime" class="fh-input fh-date-picker" placeholder="开始时间" readonly>
+                    <span class="fh-date-separator">至</span>
+                    <input type="text" id="endTime" class="fh-input fh-date-picker" placeholder="结束时间" readonly>
+                </div>
+            </div>
+            <div class="fh-filter-row" id="categoryFilterRow">
+                <span class="fh-filter-label">分类筛选：</span>
+                <div class="fh-app-filter-options" id="categoryFilterOptions">
+                </div>
+            </div>
+            <div class="fh-filter-row" id="appFilterRow" style="display: none;">
+                <span class="fh-filter-label">应用筛选：</span>
+                <div class="fh-app-filter-options" id="appFilterOptions">
+                </div>
+            </div>
+            <div class="fh-filter-row" id="queryTypeRow">
+                <span class="fh-filter-label">查询类型：</span>
+                <div class="fh-query-type-options" id="queryTypeOptions">
+                </div>
+            </div>
+            <div class="fh-filter-row">
+                <span class="fh-filter-label">任务状态：</span>
+                <div class="fh-status-options">
+                    <button class="fh-status-btn active" data-status="">全部</button>
+                    <button class="fh-status-btn" data-status="pending">待执行</button>
+                    <button class="fh-status-btn" data-status="running">执行中</button>
+                    <button class="fh-status-btn" data-status="completed">已完成</button>
+                    <button class="fh-status-btn" data-status="failed">失败</button>
+                    <button class="fh-status-btn" data-status="stopped">已停止</button>
+                </div>
+            </div>
+            <div class="fh-filter-row">
+                <span class="fh-filter-label">搜索：</span>
+                <div class="fh-search-input-wrapper">
+                    <input type="text" id="searchInput" class="fh-input" placeholder="请输入查询值或查询类型" autocomplete="off">
+                    <span class="fh-input-clear" id="searchClearBtn" title="清空">×</span>
+                </div>
+            </div>
+            <div class="fh-filter-actions">
+                <button id="batchStopBtn" class="fh-btn fh-btn-warning" disabled>批量停止</button>
+                <button id="batchDeleteBtn" class="fh-btn fh-btn-danger" disabled>批量删除</button>
+            </div>
+        </div>
+        <div class="fh-table-wrapper">
+            <table id="taskTable" class="dataTable fh-table fh-table-striped fh-table-hover">
+                <thead>
+                    <tr>
+                        <th><input type="checkbox" id="selectAll"></th>
+                        <th>查询类型</th>
+                        <th>查询值</th>
+                        <th>下发人</th>
+                        <th>下发时间</th>
+                        <th>开始时间</th>
+                        <th>完成时间</th>
+                        <th>执行信息</th>
+                        <th>资源列表</th>
+                        <th>结果</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="taskList">
+                </tbody>
+            </table>
+        </div>
+        <div id="task-pagination"></div>
+    </div>
+    <script src="js/jquery-3.6.0.min.js?v=20260521141853"></script>
+    <script src="js/crypto-js.min.js?v=20260521141853"></script>
+    <script src="js/jsencrypt.min.js?v=20260521141853"></script>
+    <script src="js/crypto-utils.js?v=20260521141853"></script>
+    <script src="fh-ui/js/fh-ui.js?v=20260521141853"></script>
+    <script src="fh-ui/js/plugins/laydate/laydate.js?v=20260521141853"></script>
+    <script src="fh-ui/js/plugins/datatables/datatables.min.js?v=20260521141853"></script>
+    <script src="js/task.js?v=20260521141853"></script>
+</body>
+</html>

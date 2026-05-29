@@ -1,0 +1,173 @@
+.fh-header-center {
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 20px 0;
+    position: relative;
+}
+
+.fh-header-center h1 {
+    text-align: center;
+    font-size: 24px;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+.fh-admin-link {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #409eff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+    border: 1px solid #409eff;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.fh-admin-link:hover {
+    background-color: #409eff;
+    color: #fff;
+}
+
+.fh-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.fh-module-section {
+    margin-bottom: 40px;
+}
+
+.fh-module-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-left: 12px;
+    border-left: 4px solid #409eff;
+}
+
+.fh-module-title {
+    font-size: 18px;
+    color: #1a1a1a;
+    font-weight: 500;
+    margin: 0;
+}
+
+.fh-task-list-link {
+    font-size: 14px;
+    color: #409eff;
+    text-decoration: none;
+    padding: 4px 12px;
+    border: 1px solid #409eff;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.fh-task-list-link:hover {
+    background-color: #409eff;
+    color: #fff;
+}
+
+.fh-app-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.fh-app-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid #e8e8e8;
+    position: relative;
+}
+
+.fh-batch-tag {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #e6a23c;
+    color: #fff;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 0 8px 0 8px;
+    line-height: 1.5;
+}
+
+.fh-app-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    border-color: #409eff;
+}
+
+.fh-card-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    color: #409eff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ecf5ff;
+    border-radius: 12px;
+}
+
+.fh-card-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.fh-card-name {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+.fh-card-desc {
+    font-size: 12px;
+    color: #909399;
+}
+
+.fh-placeholder-section {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e8e8e8;
+}
+
+.fh-placeholder-section p {
+    color: #999;
+    font-size: 16px;
+}
+
+@media (max-width: 992px) {
+    .fh-app-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .fh-app-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .fh-app-grid {
+        grid-template-columns: 1fr;
+    }
+}

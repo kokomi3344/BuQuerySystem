@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>后台管理系统</title>
+    <link rel="stylesheet" href="fh-ui/css/fh-ui.css?v=20260521141853">
+    <link rel="stylesheet" href="fh-ui/js/plugins/datatables/datatables.min.css?v=20260521141853">
+    <link rel="stylesheet" href="fh-ui/js/plugins/select2/select2.min.css?v=20260521141853">
+    <link rel="stylesheet" href="fh-ui/js/plugins/ztree/ztree.min.css?v=20260521141853">
+    <link rel="stylesheet" href="css/admin.css?v=20260521141853">
+</head>
+<body>
+    <div class="admin-layout">
+        <div class="admin-header-bar">
+            <h2 class="admin-logo">后台管理</h2>
+            <div class="admin-tabs">
+                <div class="admin-tab-item active" data-page="resource">资源管理</div>
+                <div class="admin-tab-item" data-page="business">业务管理</div>
+                <div class="admin-tab-item" data-page="resource-business">资源业务关系</div>
+                <div class="admin-tab-item" data-page="metadata">资源字段元数据</div>
+                <div class="admin-tab-item" data-page="dictionary">字典管理</div>
+                <div class="admin-tab-item" data-page="task">任务管理</div>
+            </div>
+            <a href="index.html" class="admin-back-link">返回首页</a>
+        </div>
+        <div class="admin-main">
+            <div class="admin-content" id="adminContent">
+            </div>
+        </div>
+    </div>
+    
+    <div id="modalContainer"></div>
+    <div id="imagePreviewContainer"></div>
+    
+    <script src="js/jquery-3.6.0.min.js?v=20260521141853"></script>
+    <script src="js/crypto-js.min.js?v=20260521141853"></script>
+    <script src="js/jsencrypt.min.js?v=20260521141853"></script>
+    <script src="js/crypto-utils.js?v=20260521141853"></script>
+    <script src="fh-ui/js/fh-ui.js?v=20260521141853"></script>
+    <script src="fh-ui/js/plugins/datatables/datatables.min.js?v=20260521141853"></script>
+    <script src="fh-ui/js/plugins/select2/select2.min.js?v=20260521141853"></script>
+    <script src="fh-ui/js/plugins/ztree/ztree.all.min.js?v=20260521141853"></script>
+    <script>
+        $(document).ready(function() {
+            $.ajax({
+                url: '/buquery/api/permission/admin/page',
+                method: 'GET',
+                success: function(response) {
+                    if (!(response && response.code === 200 && response.data === true)) {
+                        $('body').html('<div style="display:flex;justify-content:center;align-items:center;height:100vh;font-size:18px;color:#666;">无权访问，请稍后...</div>');
+                        setTimeout(function() {
+                            window.close();
+                        }, 2000);
+                    }
+                },
+                error: function(error) {
+                    $('body').html('<div style="display:flex;justify-content:center;align-items:center;height:100vh;font-size:18px;color:#666;">无权访问，请稍后...</div>');
+                    setTimeout(function() {
+                        window.close();
+                    }, 2000);
+                }
+            });
+        });
+    </script>
+    <script src="js/admin.js?v=20260521141853"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>可视化运维 - 首页</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/index.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">可视化运维</div>
+            <nav class="nav">
+                <a href="index.html" class="nav-item active">首页</a>
+                <a href="metric-snapshot.html" class="nav-item">指标快照</a>
+                <a href="metric-history.html" class="nav-item">指标历史</a>
+            </nav>
+            <div class="nav">
+                <a href="alert-event.html" class="nav-item">告警中心</a>
+                <a href="sms-record.html" class="nav-item">消息记录</a>
+            </div>
+            <div class="nav">
+                <a href="module-config.html" class="nav-item">配置管理</a>
+                <a href="instance-config.html" class="nav-item">实例配置</a>
+                <a href="metric-dict.html" class="nav-item">指标字典配置</a>
+                <a href="alert-rule.html" class="nav-item">预警规则配置</a>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="content-layout">
+                <div class="left-section">
+                    <div class="statistics-panel">
+                        <h2 class="panel-title">模块实例统计</h2>
+                        <div class="module-stats" id="moduleStats">
+                            <div class="loading">加载中...</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="right-section">
+                    <div class="alert-panel">
+                        <div class="panel-header">
+                            <h2 class="panel-title">告警记录</h2>
+                            <a href="sms-record.html" class="more-link">更多 &gt;</a>
+                        </div>
+                        <div class="alert-list">
+                            <div class="loading">加载中...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>字段元数据管理</title>
+    <link rel="stylesheet" href="fh-ui/css/fh-ui.css">
+    <link rel="stylesheet" href="fh-ui/js/plugins/datatables/datatables.min.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <div class="admin-header">
+        <div class="admin-header-content">
+            <h1>字段元数据管理</h1>
+            <div class="admin-header-nav">
+                <a href="admin.html" class="admin-nav-item">资源管理</a>
+                <a href="metadata-manage.html" class="admin-nav-item active">字段元数据</a>
+                <a href="task-monitor.html" class="admin-nav-item">任务监控</a>
+            </div>
+        </div>
+    </div>
+    <div class="admin-container">
+        <div class="admin-filter-section">
+            <div class="admin-filter-item">
+                <label>资源编码：</label>
+                <select id="resourceCodeFilter" class="form-select">
+                    <option value="">全部</option>
+                </select>
+            </div>
+            <button id="filterBtn" class="btn btn-primary">筛选</button>
+        </div>
+        <div class="admin-table-wrapper">
+            <table id="metadataTable" class="dataTable admin-table admin-table-striped admin-table-hover">
+                <thead>
+                    <tr>
+                        <th>资源编码</th>
+                        <th>英文字段名</th>
+                        <th>中文字段名</th>
+                        <th>展示字段名</th>
+                        <th>是否展示</th>
+                        <th>展示顺序</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="metadataList"></tbody>
+            </table>
+        </div>
+        <div id="metadata-pagination"></div>
+    </div>
+
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/crypto-js.min.js"></script>
+    <script src="js/jsencrypt.min.js"></script>
+    <script src="js/crypto-utils.js"></script>
+    <script src="fh-ui/js/fh-ui.js"></script>
+    <script src="fh-ui/js/plugins/datatables/datatables.min.js"></script>
+    <script src="js/metadata-manage.js"></script>
+</body>
+</html>

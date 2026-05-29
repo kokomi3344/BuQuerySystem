@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>批量任务创建</title>
+    <link rel="stylesheet" href="fh-ui/css/fh-ui.css?v=20260521141853">
+    <link rel="stylesheet" href="fh-ui/js/plugins/laydate/theme/default/laydate.css?v=20260521141853">
+    <link rel="stylesheet" href="css/search.css?v=20260521141853">
+    <link rel="stylesheet" href="css/batch_search.css?v=20260521141853">
+</head>
+<body>
+    <div class="fh-header">
+        <div class="fh-header-content">
+            <h1 id="appTitle">批量任务创建</h1>
+        </div>
+    </div>
+    <div class="fh-container">
+        <div class="fh-search-section">
+            <div class="fh-search-card">
+                <div class="fh-input-wrapper">
+                    <div class="resource-section">
+                        <span class="resource-label">资源选择：</span>
+                        <div id="resourceList" class="resource-list">
+                        </div>
+                    </div>
+                    
+                    <div class="query-type-section">
+                        <span class="query-type-label">查询类型：</span>
+                        <div id="queryTypeList" class="query-type-list">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="query-values-container">
+                    <div class="query-values-label">
+                        <span>查询值列表（每行一个，自动去重）</span>
+                        <span class="query-values-count" id="queryValuesCount">已输入：0 条</span>
+                    </div>
+                    <div class="query-values-body">
+                        <div class="query-values-left">
+                            <div class="batch-editor-wrapper">
+                                <div class="batch-line-numbers" id="lineNumbers"></div>
+                                <div class="batch-editor" id="batchEditor" contenteditable="true" placeholder="请输入查询值，每行一个，例如：
+value1
+value2
+value3"></div>
+                                <div class="batch-upload-btn" id="uploadBtn" title="上传Excel文件">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                        <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20M12,12L16,16H13.5V19H10.5V16H8L12,12Z"/>
+                                    </svg>
+                                </div>
+                                <input type="file" id="fileInput" accept=".xlsx,.xls" style="display:none;">
+                            </div>
+                            <div class="batch-error-actions" id="errorActions" style="display:none;">
+                                <button class="batch-delete-all-btn" id="deleteAllErrors">删除所有错误行</button>
+                            </div>
+                            <div class="batch-input-hint">提示：系统会自动过滤空行和重复值</div>
+                        </div>
+                        <div class="query-values-right">
+                            <div class="tip">
+                                <div class="tip-title">Excel 批量上传</div>
+                                <div class="tip-content">支持excel文件上传。若需要excel文件批量上传，请先<a href="/buquery/api/template/download" class="tip-link">下载模板</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fh-time-range">
+                    <span class="fh-time-label">时间筛选：</span>
+                    <div class="fh-time-options">
+                        <button class="fh-time-btn active" data-type="24h">前 24 小时</button>
+                        <button class="fh-time-btn" data-type="48h">前 48 小时</button>
+                        <button class="fh-time-btn" data-type="week">前一周</button>
+                        <button class="fh-time-btn" data-type="month">前一个月</button>
+                        <button class="fh-time-btn" data-type="3month">前三个月</button>
+                        <button class="fh-time-btn" data-type="6month">前 6 个月</button>
+                        <button class="fh-time-btn" data-type="year">前一年</button>
+                        <button class="fh-time-btn" data-type="custom">自定义</button>
+                    </div>
+                    <div class="fh-custom-time" style="display: none;">
+                        <input type="text" id="startTime" class="fh-date-picker" placeholder="开始时间" readonly>
+                        <span class="fh-date-separator">至</span>
+                        <input type="text" id="endTime" class="fh-date-picker" placeholder="结束时间" readonly>
+                    </div>
+                </div>
+                
+                <div class="batch-submit-wrapper">
+                    <button id="batchCreateBtn" class="fh-btn fh-btn-primary fh-btn-lg">创建任务</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/jquery-3.6.0.min.js?v=20260521141853"></script>
+    <script src="js/crypto-js.min.js?v=20260521141853"></script>
+    <script src="js/jsencrypt.min.js?v=20260521141853"></script>
+    <script src="js/crypto-utils.js?v=20260521141853"></script>
+    <script src="js/xlsx.full.min.js?v=20260521141853"></script>
+    <script src="fh-ui/js/fh-ui.js?v=20260521141853"></script>
+    <script src="fh-ui/js/plugins/laydate/laydate.js?v=20260521141853"></script>
+    <script src="js/batch_search.js?v=20260521141853"></script>
+</body>
+</html>

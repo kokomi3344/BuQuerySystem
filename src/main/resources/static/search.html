@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>查询页</title>
+    <link rel="stylesheet" href="fh-ui/css/fh-ui.css?v=20260521141853">
+    <link rel="stylesheet" href="fh-ui/js/plugins/laydate/theme/default/laydate.css?v=20260521141853">
+    <link rel="stylesheet" href="css/search.css?v=20260521141853">
+</head>
+<body>
+    <div class="fh-header">
+        <div class="fh-header-content">
+            <h1 id="appTitle">综合查询</h1>
+            <!--<button id="taskListBtn" class="fh-btn fh-btn-outline">任务列表</button>-->
+        </div>
+    </div>
+    <div class="fh-container">
+        <div class="fh-search-section">
+            <div class="fh-search-card">
+                <div class="fh-input-wrapper">
+                    <div class="fh-input-row">
+                        <select id="queryTypeSelect" class="fh-select">
+                        </select>
+                        <input type="text" id="searchInput" class="fh-input" placeholder="请输入查询内容" autocomplete="off">
+                    </div>
+                    <button id="searchBtn" class="fh-btn fh-btn-primary fh-btn-lg">查询</button>
+                    <a href="javascript:void(0)" id="goBatchTaskBtn" class="fh-icon-btn" title="批量创建任务" style="margin-right: 8px;">
+                        <i class="aidicon aidicon-alarm-plus"></i>
+                    </a>
+                    <a href="javascript:void(0)" id="goTaskListBtn" class="fh-icon-btn" title="任务列表">
+                        <i class="aidicon aidicon-view-list"></i>
+                    </a>
+                </div>
+                <div class="fh-resource-section">
+                    <div class="fh-resource-header">
+                        <span class="fh-resource-label">资源选择：</span>
+                        <label class="fh-select-all-wrapper">
+                            <input type="checkbox" id="selectAllResources" checked>
+                            <span>全选</span>
+                        </label>
+                    </div>
+                    <div id="resourceList" class="fh-resource-list">
+                    </div>
+                </div>
+                <div class="fh-time-range">
+                    <span class="fh-time-label">时间筛选：</span>
+                    <div class="fh-time-options">
+                        <button class="fh-time-btn active" data-type="24h">前24小时</button>
+                        <button class="fh-time-btn" data-type="48h">前48小时</button>
+                        <button class="fh-time-btn" data-type="week">前一周</button>
+                        <button class="fh-time-btn" data-type="month">前一个月</button>
+                        <button class="fh-time-btn" data-type="3month">前三个月</button>
+                        <button class="fh-time-btn" data-type="6month">前6个月</button>
+                        <button class="fh-time-btn" data-type="year">前一年</button>
+                        <button class="fh-time-btn" data-type="custom">自定义</button>
+                    </div>
+                    <div class="fh-custom-time" style="display: none;">
+                        <input type="text" id="startTime" class="fh-date-picker" placeholder="开始时间" readonly>
+                        <span class="fh-date-separator">至</span>
+                        <input type="text" id="endTime" class="fh-date-picker" placeholder="结束时间" readonly>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/jquery-3.6.0.min.js?v=20260521141853"></script>
+    <script src="js/crypto-js.min.js?v=20260521141853"></script>
+    <script src="js/jsencrypt.min.js?v=20260521141853"></script>
+    <script src="js/crypto-utils.js?v=20260521141853"></script>
+    <script src="fh-ui/js/fh-ui.js?v=20260521141853"></script>
+    <script src="fh-ui/js/plugins/laydate/laydate.js?v=20260521141853"></script>
+    <script src="js/search.js?v=20260521141853"></script>
+</body>
+</html>
